@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "title": "De ton salaire à la liberté financière",
+    "channel": "Cashflow Academy",
+    "fps": 30,
+    "width": 1920,
+    "height": 1080
+  },
+  "brand": {
+    "bg": "#0a0f0a",
+    "bgCard": "#0D1F0D",
+    "accent": "#1D9E75",
+    "accentLight": "#5DCAA5",
+    "accentDim": "#0F6E56",
+    "textPrimary": "#FFFFFF",
+    "textSecondary": "#9FE1CB"
+  },
+  "audio": {
+    "file": "./public/audio.mp3",
+    "timepoints": [
+      { "markName": "Est-ce", "timeSeconds": 0.0 },
+      { "markName": "que", "timeSeconds": 0.28 },
+      { "markName": "tu", "timeSeconds": 0.45 },
+      { "markName": "travailles", "timeSeconds": 0.62 },
+      { "markName": "dur", "timeSeconds": 1.05 },
+      { "markName": "chaque", "timeSeconds": 1.35 },
+      { "markName": "jour", "timeSeconds": 1.6 },
+      { "markName": "mais", "timeSeconds": 2.1 },
+      { "markName": "ton", "timeSeconds": 2.4 },
+      { "markName": "argent", "timeSeconds": 2.65 },
+      { "markName": "disparaît", "timeSeconds": 3.0 },
+      { "markName": "à", "timeSeconds": 3.5 },
+      { "markName": "la", "timeSeconds": 3.65 },
+      { "markName": "fin", "timeSeconds": 3.8 },
+      { "markName": "du", "timeSeconds": 3.95 },
+      { "markName": "mois", "timeSeconds": 4.1 },
+      { "markName": "La", "timeSeconds": 5.2 },
+      { "markName": "vérité", "timeSeconds": 5.45 },
+      { "markName": "c'est", "timeSeconds": 5.9 },
+      { "markName": "que", "timeSeconds": 6.1 },
+      { "markName": "personne", "timeSeconds": 6.3 },
+      { "markName": "ne", "timeSeconds": 6.75 },
+      { "markName": "t'a", "timeSeconds": 6.9 },
+      { "markName": "appris", "timeSeconds": 7.05 },
+      { "markName": "les", "timeSeconds": 7.5 },
+      { "markName": "règles", "timeSeconds": 7.65 },
+      { "markName": "du", "timeSeconds": 8.1 },
+      { "markName": "jeu", "timeSeconds": 8.3 },
+      { "markName": "Paie-toi", "timeSeconds": 9.5 },
+      { "markName": "en", "timeSeconds": 10.0 },
+      { "markName": "premier", "timeSeconds": 10.2 },
+      { "markName": "avant", "timeSeconds": 10.8 },
+      { "markName": "toutes", "timeSeconds": 11.1 },
+      { "markName": "les", "timeSeconds": 11.4 },
+      { "markName": "factures", "timeSeconds": 11.6 },
+      { "markName": "Commence", "timeSeconds": 16.0 },
+      { "markName": "aujourd'hui", "timeSeconds": 16.5 },
+      { "markName": "pas", "timeSeconds": 17.2 },
+      { "markName": "demain", "timeSeconds": 17.5 }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationSec": 5,
+      "eyebrow": "Cashflow Academy",
+      "title": "De ton salaire\nà la liberté\nfinancière",
+      "subtitle": "Même avec un petit salaire — c'est possible",
+      "accentWord": "liberté"
+    },
+    {
+      "id": "stats",
+      "type": "stats",
+      "durationSec": 6,
+      "label": "La réalité des salariés",
+      "items": [
+        { "value": 68, "suffix": "%", "label": "Sans épargne" },
+        { "value": 40, "suffix": " ans", "label": "Jusqu'à la retraite" },
+        { "value": 1800, "suffix": "€", "label": "Dépensé chaque mois" },
+        { "value": 12, "suffix": "%", "label": "Investissent régulièrement" }
+      ]
+    },
+    {
+      "id": "rule1",
+      "type": "rule",
+      "durationSec": 6,
+      "number": "01",
+      "tag": "Règle #1",
+      "title": "Paie-toi\nen premier",
+      "accentWord": "premier",
+      "description": "Avant les factures — réserve 10% de ton salaire dès le jour de paie. Automatiquement."
+    },
+    {
+      "id": "chart",
+      "type": "chart",
+      "durationSec": 7,
+      "label": "Ton argent dans 20 ans",
+      "note": "Investir 200€/mois = 148 000€ en 20 ans (à 7%/an)",
+      "bars": [
+        { "label": "Sans plan", "value": 24, "unit": "k€", "heightPct": 18 },
+        { "label": "Épargne seule", "value": 58, "unit": "k€", "heightPct": 44 },
+        { "label": "Investissement", "value": 148, "unit": "k€", "heightPct": 85 },
+        { "label": "+ Immobilier", "value": 220, "unit": "k€", "heightPct": 100 }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "durationSec": 5,
+      "title": "Commence\naujourd'hui\npas demain",
+      "accentWord": "demain",
+      "subtitle": "La liberté financière commence avec une décision",
+      "channel": "Cashflow Academy"
+    }
+  ]
+}
